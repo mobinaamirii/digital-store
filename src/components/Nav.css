@@ -1,0 +1,35 @@
+.container {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: aliceblue;
+  padding: 1.5rem 10rem;
+}
+.logo{
+    font-size: 1.25rem;
+}
+.links {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.li{
+    color: aliceblue;
+    margin: 0.5rem;
+    text-decoration: none;
+}
+.count{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(177, 39, 39);
+    border-radius: 50%;
+    width: 1.25rem;
+    height: 1.25rem;
+    top: 1.5rem;
+    right: 9rem;
+}
