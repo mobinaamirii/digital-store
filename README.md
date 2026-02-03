@@ -1,70 +1,32 @@
-# Getting Started with Create React App
+<h1>Digital Store 🛒</h1>
+<p>یک وب‌سایت فروشگاهی کوچک با React شامل دو صفحه اصلی <strong>Shop</strong> و <strong>Cart</strong> برای خرید دیجیتال محصولات با مدیریت سبد خرید.</p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+<h2>⚡ ویژگی‌ها</h2>
+<ul>
+  <li>صفحه Shop برای نمایش محصولات و افزودن به سبد خرید</li>
+  <li>صفحه Cart برای مشاهده و مدیریت آیتم‌های سبد خرید</li>
+  <li>مدیریت وضعیت سبد خرید با <strong>React Context API</strong> و <strong>useState</strong></li>
+  <li>ناوبری بین صفحات با <strong>React Router DOM</strong></li>
+  <li>کامپوننت‌های React برای ساخت رابط کاربری قابل توسعه</li>
+  <li>طراحی سبک و مینیمال با قابلیت توسعه آسان</li>
+</ul>
 
-## Available Scripts
+<h2>🛠️ تکنولوژی‌ها و ابزارها</h2>
+<ul>
+  <li><strong>React</strong> – ساختار اصلی سایت</li>
+  <li><strong>React Router DOM</strong> – ناوبری بین صفحات</li>
+  <li><strong>React Context API</strong> – مدیریت وضعیت سبد خرید</li>
+  <li><strong>useState و useContext</strong> – مدیریت state و context</li>
+  <li><strong>کامپوننت‌های React</strong> – برای ساختاردهی و دوباره‌استفاده از بخش‌های UI</li>
+</ul>
 
-In the project directory, you can run:
 
-### `npm start`
+<h2>📂 ساختار پروژه</h2>
+<ul>
+  <li><strong>src/components/</strong> – کامپوننت‌های قابل استفاده مجدد</li>
+  <li><strong>src/context/</strong> – مدیریت Context برای سبد خرید</li>
+  <li><strong>src/pages/</strong> – صفحات <em>Shop</em> و <em>Cart</em></li>
+  <li><strong>App.js</strong> – نقطه شروع برنامه و تعریف روت‌ها</li>
+  <li><strong>index.js</strong> – رندر کردن اپ React</li>
+</ul>
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
